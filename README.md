@@ -14,7 +14,7 @@
 
 <br/>
 
-![ESSECT](https://img.shields.io/badge/ESSECT-Licence_2%C3%A8me_ann%C3%A9e-1A0B2E?style=for-the-badge&labelColor=8B5CF6&color=1A0B2E)
+![ESSECT](https://img.shields.io/badge/ESSECT-Licence_3%C3%A8me_ann%C3%A9e-1A0B2E?style=for-the-badge&labelColor=8B5CF6&color=1A0B2E)
 ![Tunisie](https://img.shields.io/badge/Tunis-Tunisie-1A0B2E?style=for-the-badge&labelColor=D45DC0&color=1A0B2E)
 ![Focus](https://img.shields.io/badge/Focus-Backend_%7C_IA_%7C_Automation-1A0B2E?style=for-the-badge&labelColor=8B5CF6&color=1A0B2E)
 
@@ -26,11 +26,15 @@
 
 ## 👋 About Me
 
-Je m'appelle **Salma**, étudiante en **2ème année de Licence en Informatique de Gestion**, spécialité **E-Business**, à l'**ESSECT** (Tunisie).
+Je m'appelle **Salma**, étudiante en **3ème année de Licence Business Computing**, spécialité **E-Business**, à l'**ESSECT** (Tunis), actuellement en **semestre pré-PFE**.
 
-Ce qui me motive : comprendre comment les choses fonctionnent *derrière l'écran*, et les relier à de vrais besoins. Mes projets, tous menés dans un cadre académique ou personnel, me servent de terrain d'expérimentation pour progresser en **développement backend**, en **intelligence artificielle** et en **automatisation**.
+Je combine **développement**, **bases de données**, **intégration de modèles d'IA** et **automatisation de workflows**, avec une bonne compréhension des **processus métier** et de la méthode **Scrum**. Rigoureuse et autonome, je veux mettre ces compétences au service de l'**automatisation intelligente des processus d'entreprise**.
 
-> 🎯 **Objectif :** devenir une développeuse capable de concevoir des solutions numériques utiles, propres et bien pensées, et continuer à apprendre à chaque projet.
+Mes projets, menés dans un cadre académique ou personnel, me servent de terrain d'expérimentation pour progresser en **développement backend**, en **intelligence artificielle** et en **automatisation**.
+
+> 🎯 **Objectif :** concevoir des solutions numériques utiles, propres et bien pensées, et continuer à apprendre à chaque projet.
+
+**Au-delà du code :** membre active de l'**IEEE ENSIT Student Branch** (équipe logistique : organisation d'événements) · Langues : 🇹🇳 Arabe (langue maternelle) · 🇫🇷 Français (B2) · 🇬🇧 Anglais (B1) · 🇹🇷 Turc (B2)
 
 <br/>
 
@@ -55,7 +59,7 @@ Architecture MVC, bases de données relationnelles, authentification sécurisée
 <td width="50%" valign="top">
 
 **🔁 Automatisation**
-Concevoir des workflows avec **n8n** pour automatiser des processus, notamment en marketing digital.
+Concevoir des workflows avec **n8n** et intégrer des API d'IA pour automatiser des processus métier.
 
 </td>
 <td width="50%" valign="top">
@@ -78,7 +82,9 @@ Imaginer des plateformes à impact, comme le concept **CampusSave** contre le ga
 ![Java](https://img.shields.io/badge/Java-1A0B2E?style=for-the-badge&logo=openjdk&logoColor=D45DC0)
 ![Python](https://img.shields.io/badge/Python-1A0B2E?style=for-the-badge&logo=python&logoColor=D45DC0)
 ![PHP](https://img.shields.io/badge/PHP-1A0B2E?style=for-the-badge&logo=php&logoColor=D45DC0)
+![JavaScript](https://img.shields.io/badge/JavaScript-1A0B2E?style=for-the-badge&logo=javascript&logoColor=D45DC0)
 ![HTML5](https://img.shields.io/badge/HTML5-1A0B2E?style=for-the-badge&logo=html5&logoColor=D45DC0)
+![CSS3](https://img.shields.io/badge/CSS3-1A0B2E?style=for-the-badge&logo=css3&logoColor=D45DC0)
 
 **Frameworks & Bibliothèques**
 
@@ -86,10 +92,13 @@ Imaginer des plateformes à impact, comme le concept **CampusSave** contre le ga
 ![Laravel](https://img.shields.io/badge/Laravel-1A0B2E?style=for-the-badge&logo=laravel&logoColor=D45DC0)
 ![Flask](https://img.shields.io/badge/Flask-1A0B2E?style=for-the-badge&logo=flask&logoColor=D45DC0)
 ![PyTorch](https://img.shields.io/badge/PyTorch-1A0B2E?style=for-the-badge&logo=pytorch&logoColor=D45DC0)
+![React](https://img.shields.io/badge/React-1A0B2E?style=for-the-badge&logo=react&logoColor=D45DC0)
+![Flutter](https://img.shields.io/badge/Flutter-1A0B2E?style=for-the-badge&logo=flutter&logoColor=D45DC0)
 
 **Bases de données**
 
 ![MySQL](https://img.shields.io/badge/MySQL-1A0B2E?style=for-the-badge&logo=mysql&logoColor=D45DC0)
+![Oracle](https://img.shields.io/badge/Oracle-1A0B2E?style=for-the-badge&logo=oracle&logoColor=D45DC0)
 ![PDO](https://img.shields.io/badge/PHP_PDO-1A0B2E?style=for-the-badge&logoColor=D45DC0)
 
 **IA & Automatisation**
@@ -98,12 +107,17 @@ Imaginer des plateformes à impact, comme le concept **CampusSave** contre le ga
 ![LLaMA](https://img.shields.io/badge/LLaMA_3.2-1A0B2E?style=for-the-badge&logo=meta&logoColor=D45DC0)
 ![n8n](https://img.shields.io/badge/n8n-1A0B2E?style=for-the-badge&logo=n8n&logoColor=D45DC0)
 
-**Outils**
+**Méthodes & Outils**
 
+![Scrum](https://img.shields.io/badge/Scrum-1A0B2E?style=for-the-badge&logoColor=D45DC0)
+![Agile](https://img.shields.io/badge/Agile-1A0B2E?style=for-the-badge&logoColor=D45DC0)
+![Jira](https://img.shields.io/badge/Jira-1A0B2E?style=for-the-badge&logo=jira&logoColor=D45DC0)
 ![Git](https://img.shields.io/badge/Git-1A0B2E?style=for-the-badge&logo=git&logoColor=D45DC0)
 ![GitHub](https://img.shields.io/badge/GitHub-1A0B2E?style=for-the-badge&logo=github&logoColor=D45DC0)
 
-<!-- [À COMPLÉTER] Ajoute ici uniquement les outils que tu utilises réellement (VS Code, IntelliJ, XAMPP, Postman, Figma…) -->
+**Côté business**
+
+`E-CRM` · `Business Model Canvas` · `Modélisation décisionnelle` · `Excel` · `PowerPoint`
 
 <br/>
 
@@ -243,7 +257,7 @@ Mon site personnel en HTML, pensé pour travailler ma visibilité en ligne et mo
 <td width="50%" valign="top">
 
 🔹 **Automatisation** : workflows plus avancés avec n8n
-🔹 <!-- [À COMPLÉTER] Une techno que tu apprends en ce moment (Spring Boot, Docker, tests, API REST…) -->
+<!-- [À COMPLÉTER] Ajoute ici une ligne « 🔹 **Techno** : ... » pour ce que tu apprends vraiment en ce moment -->
 
 </td>
 </tr>
@@ -257,13 +271,13 @@ Je suis ouverte aux échanges, aux conseils et aux opportunités de **stage ou d
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1A0B2E?style=for-the-badge&logo=linkedin&logoColor=D45DC0)](https://www.linkedin.com/in/[VOTRE-LIEN-LINKEDIN](https://www.linkedin.com/in/salma-hammed-1196a7360/)) 
-[![Email](https://img.shields.io/badge/Email-1A0B2E?style=for-the-badge&logo=gmail&logoColor=D45DC0)](mailto:hammed.salma04@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1A0B2E?style=for-the-badge&logo=linkedin&logoColor=D45DC0)](https://www.linkedin.com/in/salma-hammed-1196a7360/)
+[![Email](https://img.shields.io/badge/Email-1A0B2E?style=for-the-badge&logo=gmail&logoColor=D45DC0)](mailto:hammed.salma04@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1A0B2E?style=for-the-badge&logo=googlechrome&logoColor=D45DC0)](https://VOTRE-LIEN-PORTFOLIO) <!-- [À COMPLÉTER] ex. lien GitHub Pages -->
 
 <br/>
 
-🟪 ⬜ 🟪 ⬜ 🟪
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:D45DC0,100:8B5CF6" alt="" />
 
