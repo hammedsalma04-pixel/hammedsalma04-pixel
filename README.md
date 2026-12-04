@@ -229,18 +229,12 @@ Mon site personnel en HTML, pensé pour travailler ma visibilité en ligne et mo
 
 </div>
 
-<!-- ═══ OPTIONNEL : snake de contributions animé ═══
-     Active-le après avoir ajouté .github/workflows/snake.yml (voir explications),
-     puis supprime les marqueurs de commentaire autour du bloc ci-dessous.
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hammedsalma04-pixel/hammedsalma04-pixel/output/github-snake-dark.svg" />
     <img alt="Snake des contributions" src="https://raw.githubusercontent.com/hammedsalma04-pixel/hammedsalma04-pixel/output/github-snake.svg" />
   </picture>
 </div>
-
-═══════════════════════════════════════════════ -->
 
 <br/>
 
@@ -277,7 +271,7 @@ Je suis ouverte aux échanges, aux conseils et aux opportunités de **stage ou d
 
 <br/>
 
-
+🟪 ⬜ 🟪 ⬜ 🟪
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:D45DC0,100:8B5CF6" alt="" />
 
