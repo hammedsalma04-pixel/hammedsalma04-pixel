@@ -1,6 +1,5 @@
 <!-- ═══════════════════════════════════════════════════════════
-     PROFIL GITHUB · Salma Hammed · "Pixels → Products"
-     Palette : violet #8B5CF6 · magenta #D45DC0 · nuit #0D0221 · blanc
+     PROFIL GITHUB · Salma Hammed ·
      Les éléments marqués [À COMPLÉTER] sont à remplacer.
      ═══════════════════════════════════════════════════════════ -->
 
