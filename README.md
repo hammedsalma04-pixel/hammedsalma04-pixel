@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:8B5CF6,100:D45DC0&text=Salma%20Hammed&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Pixels%20%E2%86%92%20Products&descAlignY=60&descSize=20&animation=fadeIn" alt="Salma Hammed — Pixels to Products" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:8B5CF6,100:D45DC0&text=Salma%20Hammed&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Pixels%20%E2%86%92%20Products&descAlignY=60&descSize=20&animation=fadeIn" alt="Salma Hammed  />
 
 <a href="https://github.com/hammedsalma04-pixel">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D45DC0&center=true&vCenter=true&width=620&height=40&lines=%C3%89tudiante+en+Informatique+de+Gestion+%C2%B7+E-Business;Backend+Development+%C2%B7+IA+%C2%B7+Automatisation;Je+transforme+des+id%C3%A9es+en+produits+num%C3%A9riques" alt="Typing animation" />
@@ -16,8 +16,6 @@
 ![ESSECT](https://img.shields.io/badge/ESSECT-Licence_3%C3%A8me_ann%C3%A9e-1A0B2E?style=for-the-badge&labelColor=8B5CF6&color=1A0B2E)
 ![Tunisie](https://img.shields.io/badge/Tunis-Tunisie-1A0B2E?style=for-the-badge&labelColor=D45DC0&color=1A0B2E)
 ![Focus](https://img.shields.io/badge/Focus-Backend_%7C_IA_%7C_Automation-1A0B2E?style=for-the-badge&labelColor=8B5CF6&color=1A0B2E)
-
-🟪 ⬜ 🟪 ⬜ 🟪
 
 </div>
 
